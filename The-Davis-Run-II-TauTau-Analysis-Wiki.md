@@ -6,9 +6,15 @@ From these Ntuples the code also supports production of CMSSW-independent ROOT T
 
 Eventually, full analysis (up to limit computation inputs) tools will be added.
 
-The pages linked on the right (will) provide detailed descriptions for each of the subpackages, and include instructions for configuration and usage.
+The pages wiki pages linked below (will) provide detailed descriptions for each of the subpackages, and include instructions for configuration and usage.
 
 The latest code branches are listed below.
+
 ### **Current Recommended Branch =  master**
 
 ### **Current Development Branch =  flatTuple_v2** 
+
+### Wiki Navigation
+
+https://github.com/sshalhou/DavisRunIITauTau/wiki/Description-of-FlatTuple-Content
+
