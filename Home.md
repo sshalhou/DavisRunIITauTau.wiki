@@ -1,6 +1,6 @@
 # Welcome to the DavisRunIITauTau wiki!
 
-The **DavisRunIITauTua** code described in this wiki is intended to provide for the production of EDM/CMSSW compliant **Ntuples** (from mini-AOD input) with sufficient retention of event information for basic-to-advanced analyses in diTau final states.
+The **DavisRunIITauTau** code described in this wiki is intended to provide for the production of EDM/CMSSW compliant **Ntuples** (from mini-AOD input) with sufficient retention of event information for basic-to-advanced analyses in diTau final states.
 
 From these Ntuples the code also supports production of CMSSW-independent ROOT TTrees (called **FlatTuples** in this code). 
 
