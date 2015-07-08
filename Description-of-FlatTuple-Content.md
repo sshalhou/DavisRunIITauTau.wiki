@@ -22,7 +22,7 @@ for each pair, the following info is available in the FlatTuple:
 
 
 | **Variable Name in FlatTupe** | **C++ Type** | **Description** |
-|:------------- |:-------------|:-------------|
+|:--------------------------|:--------------------------|:---------------------------------------|
 |  treeInfoString      | std::string | equal to the NAME_ parameter passed to the FlatTupleGenerator and is identical to the folder name containing the FlatTuple TTree |
 | AppliedLepCuts      | std::vector\<std::string\>      | the cuts applied to the current tree, a complete record of all known cut strings in the LeptonCutVecSrc VPSet, **does not indicate pass/fail** for a given event, but serves as a reminder of what settings were used during FlatTuple production|
 | run      | unsigned int    | from const edm::Event& iEvent, is set to iEvent.id().run() |
