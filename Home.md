@@ -6,6 +6,6 @@ From these Ntuples the code also supports production of CMSSW-independent ROOT T
 
 Eventually, full analysis (up to limit computation inputs) tools will be added.
 
-The wiki pages linked below (will) provide detailed descriptions for each of the subpackages, and include instructions for configuration and usage.
+The wiki pages linked to the right (will) provide detailed descriptions for each of the subpackages, and include instructions for configuration and usage.
 
 
