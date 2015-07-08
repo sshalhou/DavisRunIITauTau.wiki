@@ -45,3 +45,20 @@ for each pair, the following info is available in the FlatTuple:
 |mvaMET_cov00 <br> mvaMET_cov01 <br> mvaMET_cov10 <br>mvaMET_cov11 | double | MVA MET significnace matrix elements 00,01,10, and 11 |
 | pfMET <br> pfMETphi | double | the PF MET and PF MET Phi  - computed pairwise for leg1 and leg2 |
 |pfMET_cov00 <br> pfMET_cov01 <br> pfMET_cov10 <br>pfMET_cov11 | double | PF MET significnace matrix elements 00,01,10, and 11 |
+| leg1_leptonType <br> leg2_leptonType | int | the lepton flavor see TupleObjects/interface/TupleLeptonTypes.h|
+| leg1_dz <br> leg2_dz | float | lepton dz see CustomPatCollectionProducers/src/{Electron,Muon,Tau}Clones.cc |
+| leg1_dxy <br> leg2_dxy | float | lepton dxy see CustomPatCollectionProducers/src/{Electron,Muon,Tau}Clones.cc |
+| leg1_EffectiveArea <br> leg2_EffectiveArea | float | the effective area, see CustomPatCollectionProducers/src/{Electron,Muon}Clones.cc |
+| leg1_charge <br> leg2_charge | int | lepton sign |
+| leg1_PFpdgId <br> leg2_PFpdgId | int | the PDG ID code assigned by the **PF reconstruction**|
+| leg1_GENpdgId <br> leg2_GENpdgId | int | the PDG ID code of the **PAT-embedded generator particle match** |
+| leg1_GENMOTHERpdgId <br> leg2_GENMOTHERpdgId | int | the PDG ID code of the PAT-embedded generator particle match's mother |
+| leg1_IP <br> leg2_IP | float | IP, see CustomPatCollectionProducers/src/{Electron,Muon}Clones.cc |
+| leg1_IPerror <br> leg2_IPerror | float | error on IP, see CustomPatCollectionProducers/src/{Electron,Muon}Clones.cc |
+| leg1_PUchargedHadronIso <br> leg2_PUchargedHadronIso | float | isolation related quantity see CustomPatCollectionProducers/src/LeptonRelativeIsolationTool.cc  |
+| leg1_chargedHadronIso <br> leg2_chargedHadronIso | float | isolation related quantity see CustomPatCollectionProducers/src/LeptonRelativeIsolationTool.cc |
+| leg1_neutralHadronIso <br> leg2_neutralHadronIso | float | isolation related quantity see CustomPatCollectionProducers/src/LeptonRelativeIsolationTool.cc  |
+| leg1_photonIso <br> leg2_photonIso | float | isolation related quantity see CustomPatCollectionProducers/src/LeptonRelativeIsolationTool.cc  |
+| leg1_DepositR03ECal <br> leg2_DepositR03ECal | float |  muon isolationR03 quantity, see /CustomPatCollectionProducers/src/MuonClones.cc |
+| leg1_DepositR03Hcal <br> leg2_DepositR03Hcal | float | muon isolationR03 quantity, see /CustomPatCollectionProducers/src/MuonClones.cc |
+| leg1_DepositR03TrackerOfficial <br> leg2_DepositR03TrackerOfficial | float | muon isolationR03 quantity, see /CustomPatCollectionProducers/src/MuonClones.cc |
