@@ -46,6 +46,14 @@ for each pair, the following info is available in the FlatTuple:
 | pfMET <br> pfMETphi | double | the PF MET and PF MET Phi  - computed pairwise for leg1 and leg2 |
 |pfMET_cov00 <br> pfMET_cov01 <br> pfMET_cov10 <br>pfMET_cov11 | double | PF MET significnace matrix elements 00,01,10, and 11 |
 | leg1_leptonType <br> leg2_leptonType | int | the lepton flavor see TupleObjects/interface/TupleLeptonTypes.h|
+| leg1_pt <br> leg1_eta <br> leg1_phi <br> leg1_M | double | the reco 4-vector components of leg1 |
+| leg2_pt <br> leg2_eta <br> leg2_phi <br> leg2_M | double | the reco 4-vector components of leg2 |
+| leg1_gen_pt <br> leg1_gen_eta <br> leg1_gen_phi <br> leg1_gen_M | double | the PAT embedded gen-match object's 4-vector components for leg1 |
+| leg2_gen_pt <br> leg2_gen_eta <br> leg2_gen_phi <br> leg2_gen_M | double | the PAT embedded gen-match object's 4-vector components for leg2 |
+| leg1_genMother_pt <br> leg1_genMother_eta <br> leg1_genMother_phi <br> leg1_genMother_M | double | the PAT embedded gen-match object's mother's 4-vector components for leg1 |
+| leg2_genMother_pt <br> leg2_genMother_eta <br> leg2_genMother_phi <br> leg2_genMother_M | double | the PAT embedded gen-match object's mother's 4-vector components for leg2 |
+| leg1_genJet_pt <br> leg1_genJet_eta <br> leg1_genJet_phi <br> leg1_genJet_M | double | the PAT embedded gen-Jet object's 4-vector components for leg1 (relevant for taus) |
+| leg2_genJet_pt <br> leg2_genJet_eta <br> leg2_genJet_phi <br> leg2_genJet_M | double | the PAT embedded gen-Jet object's 4-vector components for leg2 (relevant for taus) |
 | leg1_dz <br> leg2_dz | float | lepton dz see CustomPatCollectionProducers/src/{Electron,Muon,Tau}Clones.cc |
 | leg1_dxy <br> leg2_dxy | float | lepton dxy see CustomPatCollectionProducers/src/{Electron,Muon,Tau}Clones.cc |
 | leg1_EffectiveArea <br> leg2_EffectiveArea | float | the effective area, see CustomPatCollectionProducers/src/{Electron,Muon}Clones.cc |
