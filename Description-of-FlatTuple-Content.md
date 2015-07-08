@@ -23,8 +23,8 @@
 for each pair, the following info is available in the FlatTuple:
 
 
-| **Variable Name in FlatTupe** | **C++ Type** | **Description** |
-|:----------|:----------|:------------------------------------------------------------|
+| **Variable Name(s) in FlatTupe** | **C++ Type** | **Description** |
+|:-------------|:-------------|:-------------|
 |  treeInfoString      | std::string | equal to the NAME_ parameter passed to the FlatTupleGenerator and is identical to the folder name containing the FlatTuple TTree |
 | AppliedLepCuts      | std::vector\<std::string\>      | the cuts applied to the current tree, a complete record of all known cut strings in the LeptonCutVecSrc VPSet, **does not indicate pass/fail** for a given event, but serves as a reminder of what settings were used during FlatTuple production|
 | run      | unsigned int    | from const edm::Event& iEvent, is set to iEvent.id().run() |
@@ -41,3 +41,7 @@ for each pair, the following info is available in the FlatTuple:
 | MTmvaMET_leg2 | double | the transvers mass (MT) using the mvaMET and leg2 | 
 | MTpfMET_leg1 | double | the transvers mass (MT) using the PFMET and leg1 | 
 | MTpfMET_leg2 | double | the transvers mass (MT) using the PFMET and leg2 | 
+| mvaMET <br> mvaMETphi | double | the MVA MET and MVA MET Phi  - computed pairwise for leg1 and leg2 |
+|mvaMET_cov00 <br> mvaMET_cov01 <br> mvaMET_cov10 <br>mvaMET_cov11 | double | MVA MET significnace matrix elements 00,01,10, and 11 |
+| pfMET <br> pfMETphi | double | the PF MET and PF MET Phi  - computed pairwise for leg1 and leg2 |
+|pfMET_cov00 <br> pfMET_cov01 <br> pfMET_cov10 <br>pfMET_cov11 | double | PF MET significnace matrix elements 00,01,10, and 11 |
