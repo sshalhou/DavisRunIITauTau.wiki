@@ -21,6 +21,8 @@
 ***
 #### Table of TTree Branches
 
+(scroll right to see the full description)
+
 for each pair, the following info is available in the FlatTuple:
 
 
@@ -72,3 +74,4 @@ for each pair, the following info is available in the FlatTuple:
 | leg1_DepositR03Hcal <br> leg2_DepositR03Hcal | float | muon isolationR03 quantity, see /CustomPatCollectionProducers/src/MuonClones.cc |
 | leg1_DepositR03TrackerOfficial <br> leg2_DepositR03TrackerOfficial | float | muon isolationR03 quantity, see /CustomPatCollectionProducers/src/MuonClones.cc |
 | leg1_isGlobalMuon <br> leg2_isGlobalMuon <br> leg1_isGoodGlobalMuon <br> leg2_isGoodGlobalMuon <br> leg1_passesMediumMuonId <br> leg2_passesMediumMuonId <br> leg1_isLooseMuon <br> leg2_isLooseMuon <br> leg1_isPFMuon <br> leg2_isPFMuon <br> leg1_isSoftMuon <br> leg2_isSoftMuon <br> leg1_isTightMuon <br> leg2_isTightMuon <br> leg1_isTrackerMuon <br> leg2_isTrackerMuon <br> leg1_muonCombQualChi2LocalPosition <br> leg2_muonCombQualChi2LocalPosition <br> leg1_muonCombQualTrkKink <br> leg2_muonCombQualTrkKink <br> leg1_muonGlobalTrackNormChi2 <br> leg2_muonGlobalTrackNormChi2 <br> leg1_muonInnerTrkValidFraction <br> leg2_muonInnerTrkValidFraction <br> leg1_muonSegmentCompatibility <br> leg2_muonSegmentCompatibility | float | muon ID related quanties, see CustomPatCollectionProducers/src/MuonClones.cc |
+|leg1_raw_electronMVA <br> leg2_raw_electronMVA <br> leg1_passFail_electronMVA <br> leg2_passFail_electronMVA <br> leg1_SuperClusterEta <br> leg2_SuperClusterEta <br> leg1_hadronicOverEm <br> leg2_hadronicOverEm <br> leg1_isEB <br> leg2_isEB <br> leg1_isEBEEGap <br> leg2_isEBEEGap <br> leg1_isEBEtaGap <br> leg2_isEBEtaGap <br> leg1_isEBPhiGap <br> leg2_isEBPhiGap <br> leg1_isEE <br> leg2_isEE <br> leg1_isEEDeeGap <br> leg2_isEEDeeGap <br> leg1_isEERingGap <br> leg2_isEERingGap <br> leg1_deltaEtaSuperClusterTrackAtVtx <br> leg2_deltaEtaSuperClusterTrackAtVtx <br> leg1_deltaPhiSuperClusterTrackAtVtx <br> leg2_deltaPhiSuperClusterTrackAtVtx <br> leg1_sigmaEtaEta <br> leg2_sigmaEtaEta <br> leg1_sigmaIetaIeta <br> leg2_sigmaIetaIeta <br> leg1_sigmaIphiIphi <br> leg2_sigmaIphiIphi <br> leg1_numberOfMissingInnerHits <br> leg2_numberOfMissingInnerHits <br> leg1_numberOfMissingOuterHits <br> leg2_numberOfMissingOuterHits <br> leg1_numberOfTrackHits <br> leg2_numberOfTrackHits <br> leg1_passConversionVeto <br> leg2_passConversionVeto | float | electron ID related quanties, see CustomPatCollectionProducers/src/ElectronClones.cc |
