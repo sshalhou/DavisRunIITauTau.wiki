@@ -1,5 +1,24 @@
-**This page describes the TTree branches contained in the FlatTuple produced by FlatTupleGenerator**
+***
+### This page describes the TTree branches contained in the FlatTuple produced by FlatTupleGenerator
+***
 
+#### FlatTuple General Structure :
+
+1. The root file produced by FlatTupleGenerator EDAnalyzer will be named **FlatTuple.root** if produced locally.
+2. In the case that the file was produced using CRAB, there will be a ~random set of characters appended to the fileName : **FlatTuple_9_1_YMw.root**, in this case the 9 means this was the 9th CRAB job, the 1 means run attempt 1, and YMw are random (I think) 
+3. The **NAME** parameter given to the FlatTupleGenerator module in the python config file determines the name of the folder holding the FlatTuple, this allows for multiple invocations of the FlatTupleGenerator in one run (for example once with NAME=PASSCUTS and a 2nd time with NAME=NOCUTS, results in 2 TTrees in the root file PASSCUTS/FlatTuple and  NOCUTS/FlatTuple)
+4. **Every 'diTau' pair is treated as an independent entry in the FlatTuple**. For example suppose an event has 3 leptons A, B, and C.  For this event the FlatTuple would contain 3 separate entries one each for AB, AC, and BC. In the FlatTuple, the pairRank variable (see below) is the key to distinguishing between the different lepton combinations in a single event. An example is shown in the table, where the pair with visible mass = 75.99 GeV is the 'best' pair for this event:
+
+| **Run,Event,luminosityBlock** | **visible diTau Mass** | **pairRank** |
+|:------------- |:-------------|:-------------|
+| 1, 9647, 97 | 75.99 | 0 |
+| 1, 9647, 97 | 87.83 | 1 |
+| 1, 9647, 97 | 117.72 | 2 |
+
+***
+#### Table of TTree Branches
+
+for each pair, the following info is available in the FlatTuple:
 
 
 | **Variable Name in FlatTupe** | **C++ Type** | **Description** |
